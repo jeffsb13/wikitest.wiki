@@ -1,3 +1,9 @@
+Sidebar
+- [[Installation]]
+  - [[Installation#contribute]]
+= [3.1](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.1) (Planning)
+
+
 #Releases
 
 [3.1](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.1) (Planning)
