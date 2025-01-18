@@ -21,7 +21,7 @@
 
 ### Latest Meetings
 
-[January 16, 2025](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
+[January 16, 2025](https://github.com/jeffsb13/wikitest/wiki/January-16,-2025)
 
 [December 12, 2024](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
 
