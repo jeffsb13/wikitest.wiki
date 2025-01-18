@@ -19,7 +19,7 @@
 
 # KMIP TC Meetings
 
-[Meeting Minutes] (https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings) - Work in Progress
+[Meeting Minutes](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings) - Work in Progress
 
 ### Latest Meetings
 
@@ -27,7 +27,7 @@
 
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
 
-### [Past Meetings] (https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings) - Work in Progress
+### [Past Meetings](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings) - Work in Progress
 
 # Areas of Interest
 List of known KMIP Implementations
