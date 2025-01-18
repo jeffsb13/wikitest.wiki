@@ -17,7 +17,7 @@
 
 1.0 (Obsolete)
 
-# KMIP TC Meetings
+# TC Meetings
 
 ### Latest Meetings
 
