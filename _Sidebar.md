@@ -23,13 +23,13 @@
 
 [January 16, 2025](https://github.com/jeffsb13/wikitest/wiki/January-16,-2025)
 
-[December 12, 2024](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
+[December 12, 2024](https://github.com/jeffsb13/wikitest/wiki/December-12,-2024)
 
 ### Latest Meetings - Option 2
 
 [January 16, 2025](https://github.com/jeffsb13/wikitest/wiki/2025-01-16)
 
-[December 12, 2024](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
+[December 12, 2024](https://github.com/jeffsb13/wikitest/wiki/2024-12-12)
 
 ### [Meeting Minutes](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings)
 
