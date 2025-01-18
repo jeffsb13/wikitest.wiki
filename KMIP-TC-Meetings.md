@@ -1,5 +1,3 @@
-## 2024
-
 <details>
 
 <summary> 2024 </summary>
