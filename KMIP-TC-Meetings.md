@@ -1,4 +1,8 @@
-## KMIP TC Meetings
+## 2024
+
+<details>
+
+<summary> 2024 </summary>
 
 #### December 2024 Meeting Minutes
 - December 12, 2024
@@ -36,6 +40,9 @@
 #### January 2024 Meeting Minutes
 - January 11, 2024
 
+</details>
+
+<details>
 #### December 2023 Meeting Minutes
 - [December 14, 2023](https://github.com/oasis-tcs/kmip/wiki/Minutes-2023-12-14)
 
@@ -574,3 +581,5 @@
 **Note:** KMIP Version 1.1 published on 24-January-2013
 
 **Note:** KMIP Version 1.0 published on 1-October-2010
+
+</details>
