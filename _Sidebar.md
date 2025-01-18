@@ -1,8 +1,7 @@
-# Heading 1
+### Heading 1
 
 ## Heading 1a
 [3.1](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.1) (Planning)
-
 [3.0](https://github.com/oasis-tcs/kmip/wiki/KMIP-3.0) (Current development version)
 
 
