@@ -31,6 +31,12 @@
 
 [December 12, 2024](https://github.com/jeffsb13/wikitest/wiki/2024-12-12)
 
+### Latest Meetings - Option 3
+
+[2025-01-16](https://github.com/jeffsb13/wikitest/wiki/2025-01-16)
+
+[2024-12-12](https://github.com/jeffsb13/wikitest/wiki/2024-12-12)
+
 ### [Meeting Minutes](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings)
 
 # Areas of Interest
