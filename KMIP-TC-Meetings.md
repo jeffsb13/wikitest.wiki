@@ -283,7 +283,7 @@
 - September 19, 2019
 - September 5, 2019
 
-##### August 2019 Meeting Mintues
+##### August 2019
 - August 29, 2019
 - August 22, 2019
 - August 8, 2019
@@ -638,7 +638,7 @@
 
 <summary>2013</summary>
 
-##### December 2013 Minutes
+##### December 2013
 - December 12, 2013
 - December 05, 2013
 
