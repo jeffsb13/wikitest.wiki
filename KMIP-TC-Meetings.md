@@ -2,13 +2,16 @@
 
 <summary> 2025 </summary>
 
+#### January 2025
+- January 16, 2025
+
 </details>
 
 <details>
 
 <summary> 2024 </summary>
 
-#### December 2024 Meeting Minutes
+#### December 2024
 - December 12, 2024
 
 #### November 2024 Meeting Minutes
