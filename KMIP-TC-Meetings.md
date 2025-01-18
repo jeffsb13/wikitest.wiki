@@ -1,3 +1,9 @@
+<details open>
+
+<summary> 2025 </summary>
+
+</details>
+
 <details>
 
 <summary> 2024 </summary>
