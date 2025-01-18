@@ -27,6 +27,8 @@
 <details>
 <summary>2023</summary>
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
+</details>
+<details>
 <summary>2022</summary>
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
 </details>
