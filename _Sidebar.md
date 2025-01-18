@@ -19,15 +19,13 @@
 
 # KMIP TC Meetings
 
-[Meeting Minutes](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings) - Work in Progress
-
 ### Latest Meetings
 
-[Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
+[January 16, 2025](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
 
-[Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
+[December 12, 2024](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings)
 
-### [Past Meetings](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings) - Work in Progress
+### [Meeting Minutes](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings)
 
 # Areas of Interest
 List of known KMIP Implementations
