@@ -19,6 +19,8 @@
 
 # KMIP TC Meetings
 
+[Meeting Minutes] (https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings) - Work in Progress
+
 ### Latest Meetings
 
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
