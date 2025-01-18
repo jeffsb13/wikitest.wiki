@@ -18,12 +18,12 @@
 [1.0](https://docs.oasis-open.org/kmip/spec/v1.0/os/) (Obsolete)
 
 # KMIP TC Meetings
-2024
 <details>
+<summary>2024</summary>
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
 </details>
-2023
 <details>
+<summary>2023</summary>
 [Meeting Minutes](https://github.com/oasis-tcs/kmip/wiki/KMIP-TC-Meetings) - Work in Progress
 </details>
 
