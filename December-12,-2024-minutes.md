@@ -1,4 +1,3 @@
-## Meeting Minutes December 12, 2024
 ### Meeting commenced 17:01 PM US-EST
 
 #### Attendance
