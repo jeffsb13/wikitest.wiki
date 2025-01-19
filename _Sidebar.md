@@ -19,9 +19,9 @@
 
 # TC Meetings
 
-### Latest Meetings
-
 [Meeting Minutes](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings)
+
+### Latest Meetings
 
 [January 16, 2025](https://github.com/jeffsb13/wikitest/wiki/January-16,-2025-minutes)
 
