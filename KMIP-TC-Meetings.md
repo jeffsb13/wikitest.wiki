@@ -12,10 +12,10 @@
 <summary>2024</summary>
 
 ##### December 2024
-- December 12, 2024
+- [December 12, 2024](https://github.com/jeffsb13/wikitest/wiki/December-12,-2024-minutes)
 
 ##### November 2024
-- [November 14, 2024](https://github.com/oasis-tcs/kmip/wiki/Minutes-2024-11-14)
+- November 14, 2024
 
 ##### October 2024
 - October 17, 2024
