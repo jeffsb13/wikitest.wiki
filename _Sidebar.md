@@ -19,7 +19,7 @@
 
 # TC Meetings
 
-### Latest Meetings - Option 1
+### Latest Meetings
 
 [January 16, 2025](https://github.com/jeffsb13/wikitest/wiki/January-16,-2025-minutes)
 
