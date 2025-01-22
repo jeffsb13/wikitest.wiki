@@ -4,8 +4,6 @@
 ##### January 2025
 - January 16, 2025
 
-</details>
-
 <details>
 
 <summary>2024</summary>
