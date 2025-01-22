@@ -1,9 +1,9 @@
 ## 2025
-#### January 2025
+### January 2025
 - January 16, 2025
 
 ## 2024
-##### December 2024
+#### December 2024
 - [December 12, 2024](https://github.com/jeffsb13/wikitest/wiki/December-12,-2024-minutes)
 
 ##### November 2024
