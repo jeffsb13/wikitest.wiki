@@ -35,7 +35,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ##### August 2024
 - [August 22, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-August-22,-2024)
-- [August 8, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-August-8,-2024)
+- [August 08, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-August-08,-2024)
 
 ##### July 2024
 - [July 25, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-July-25,-2024)
@@ -52,7 +52,7 @@ Jump to: [2025](#2025), [2024](#2024), [2023](#2023), [2022](#2022), [2021](#202
 
 ##### March 2024
 - [March 21, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-21,-2024)
-- [March 7, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-7,-2024)
+- [March 07, 2024](https://github.com/oasis-tcs/kmip/wiki/Meeting-Minutes-for-March-07,-2024)
 
 ##### January 2024
 - January 11, 2024
