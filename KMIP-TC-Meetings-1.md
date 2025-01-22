@@ -41,10 +41,9 @@
 ##### January 2024
 - January 11, 2024
 
-<details>
+<br>
 
-<summary>2023</summary>
-
+## 2023
 ##### December 2023
 - [December 14, 2023](https://github.com/oasis-tcs/kmip/wiki/Minutes-2023-12-14)
 
@@ -90,12 +89,9 @@
 ##### January 2023
 - January 12, 2023
 
-</details>
+<br>
 
-<details>
-
-<summary>2022</summary>
-
+## 2022
 ##### December 2022
 - December 15, 2022
 - December 1, 2022
@@ -136,12 +132,9 @@
 ##### January 2022
 - January 13, 2022
 
-</details>
+<br>
 
-<details>
-
-<summary>2021</summary>
-
+## 2021
 ##### December 2021
 - December 02, 2021
 
@@ -184,12 +177,9 @@
 - January 28, 2021
 - January 14, 2021
 
-</details>
+<br>
 
-<details>
-
-<summary>2020</summary>
-
+## 2020
 ##### December 2020
 - December 17, 2020
 - December 10, 2020
@@ -248,12 +238,9 @@
 - January 16, 2020
 - January 9, 2020
 
-</details>
+<br>
 
-<details>
-
-<summary>2019</summary>
-
+## 2019
 ##### December 2019
 - December 12, 2019
 
@@ -315,12 +302,9 @@
 - January 24, 2019
 - January 10, 2019
 
-</details>
+<br>
 
-<details>
-
-<summary>2018</summary>
-
+## 20218
 ##### December 2018
 - December 20, 2018
 - December 13, 2018
@@ -381,12 +365,9 @@
 - January 18, 2018
 - January 11, 2018
 
-</details>
+<br>
 
-<details>
-
-<summary>2017</summary>
-
+## 2017
 ##### December 2017
 - December 14, 2017
 - December 07, 2017
@@ -440,12 +421,9 @@
 - January 26, 2017
 - January 05, 2017
 
-</details>
+<br>
 
-<details>
-
-<summary>2016</summary>
-
+## 2016
 ##### December 2016
 - December 08, 2016
 - December 1, 2016
@@ -499,12 +477,9 @@
 - January 14, 2016
 - January 7, 2016
 
-</details>
+<br>
 
-<details>
-
-<summary>2015</summary>
-
+## 2015
 ##### December 2015
 - December 17, 2015
 - December 10, 2015
@@ -565,12 +540,9 @@
 - January 15, 2015
 - January 08, 2015
 
-</details>
+<br>
 
-<details>
-
-<summary>2014</summary>
-
+## 2014
 ##### December 2014
 - December 18, 2014
 - December 11, 2014
@@ -624,12 +596,9 @@
 - January 30, 2014
 - January 09, 2014
 
-</details>
+<br>
 
-<details>
-
-<summary>2013</summary>
-
+## 2013
 ##### December 2013
 - December 12, 2013
 - December 05, 2013
@@ -642,12 +611,7 @@
 
 **Note:** KMIP Version 1.1 published on 24-January-2013
 
-</details>
+<br>
 
-<details>
-
-<summary>2010</summary>
-
+## 2010
 **Note:** KMIP Version 1.0 published on 1-October-2010
-
-</details>
