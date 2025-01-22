@@ -19,7 +19,9 @@
 
 # TC Meetings
 
-[Meeting Minutes](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings)
+[Meeting Minutes 1](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings-1)
+
+[Meeting Minutes 2](https://github.com/jeffsb13/wikitest/wiki/KMIP-TC-Meetings-2)
 
 ### Latest Meetings
 
