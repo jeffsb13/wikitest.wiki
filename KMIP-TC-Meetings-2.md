@@ -1,6 +1,6 @@
 <details open>
 
-<summary># 2025</summary>
+<summary>2025</summary>
 
 ##### January 2025
 - January 16, 2025
