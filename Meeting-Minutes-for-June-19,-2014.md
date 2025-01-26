@@ -100,3 +100,7 @@ b. Change front page to modify editor and co-chair names as deemed n
 - Mark Joseph seconds
 
 # Meeting Adjourned 8:43PM GMT
+
+<br>
+
+[Original Minutes](https://github.com/jeffsb13/wikitest/blob/main/meeting_minutes/2014-06-19.wiki)
