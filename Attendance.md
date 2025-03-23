@@ -9,3 +9,16 @@ Voter Eligibility Requirements
 | February 27, 2025 | | X | X | X | X | X | X | X | X |
 | February 13, 2025 | X | X | X | X | X | X | X | X | X |
 | January 16, 2025 | X | X | X | X | X | X | X | X | X |
+| December 12,2024 | X | X | X | X | X | X | X | X | X |
+| November 14,2024 |  | X |  | X | X | X | X | X | X |
+| October 17,2024 |  | X | X | X | X | X | X | X | X |
+| September 5,2024 | X | X | X | X | X | X | X | X | X |
+| August 22,2024 | X | X | X | X |  | X | X |  | X |
+| August 8,2024 | X | X | X | X | X | X | X |  | X |
+| July 25,2024 | X | X | X | X | X | X | X | X | 
+| July 11,2024 | X | X | X | X | X |  | X | X | X |
+| July 27,2024 | X | X | X | X |  | X | X |  | X |
+| May 16,2024 | X | X | X | X |  |  | X | X | X |
+| April 18,2024 | X | X | X | X | X | X | X | X | X |
+| March 21,2024 | X | X | X | X | X |  | X | X | X |
+| March 7,2024 |  | X | X | X | X | X | X | X | X |
